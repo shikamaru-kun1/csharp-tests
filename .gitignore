@@ -1,0 +1,12 @@
+### Text Files ###
+*.txt
+
+### Project Build ###
+bin/
+obj/
+
+### User-specific files ###
+*.suo
+*.user
+*.userosscache
+*.sln.docstates
